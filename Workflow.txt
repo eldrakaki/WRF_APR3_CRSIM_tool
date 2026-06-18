@@ -1,0 +1,19 @@
+1. Regrid Radar measurements Apr3 files-> Apr3_regridded files
+D:\ASKOS\codes\RADAR_OBS\apr3_super_obs_3km.py
+
+2. Collocate regridded measurements with the model outputs WRF Files + Apr3_regridded files -> excel files 
+D:\ASKOS\codes\RADAR_OBS\RADAR_workflow\APR3_Wband_WRF_collocation_nearest_grid_multiple_arp3_supe_obs_files.ipynb
+
+3. Create parameters files excel_collocation file -> txt PARAMETER FILES
+D:\ASKOS\codes\RADAR_OBS\RADAR_workflow\Create_CR-SIM_PARAMETERS_files.ipynb
+
+4.Perform multiple crsim runs WRF_directory txt PARAMETER FILES + -> CRSIM_directory
+E:\backup\work\ASKOS\run_crsim_batch.py 
+
+5. create collocated model reflectivity curtains and store to zarr files (WRF, CRSIM, APR3, APR3 regridded)
+D:\ASKOS\codes\RADAR_OBS\apr3_crsim_wrf_collocated_profiles_to_zarr_supe_obs.py
+ 
+
+
+
+
